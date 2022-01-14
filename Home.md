@@ -1,1 +1,1 @@
-![](https://img.shields.io/badge/pylint%20score-2/10-red)
+![](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/o-lenczyk/garry-s-chess-2.0/main/test-results/endpoint.json)
